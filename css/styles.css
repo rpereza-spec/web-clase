@@ -1,19 +1,53 @@
+/* Variables i estils generals */
+:root {
+    --primari: #2e9e5b;
+    --secundari: #1750a1;
+    --blanc: #ffffff;
+    --fosc: #333333;
+    --gris: #e1e1e1;
+    --mida-lletra: 16px;
+}
+
 html {
     font-size: 62.5%;
 }
 
 body {
-    font-size: 16px;
+    font-size: var(--mida-lletra);
     font-family: 'Roboto', sans-serif;
 }
 
+/* Utilitats */
+.contenidor {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.bg-primari {
+    background-color: var(--primari);
+}
+
+/* Capçalera */
 .titol {
-    color: #1750a1;
+    color: var(--secundari);
     text-align: center;
     font-size: 3.8rem;
 }
 
 .titol span {
-    color: #2e9e5b;
+    color: var(--primari);
     font-size: 2rem;
+}
+
+/* Navegació */
+.navegacio-principal a {
+    color: var(--blanc);
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 700;
+    padding: 1rem;
+}
+
+.navegacio-principal a:hover {
+    background-color: var(--secundari);
 }
